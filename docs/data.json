@@ -1,5 +1,5 @@
 {
- "generated_at_ct": "2026-12-02T22:21:46-06:00",
+ "generated_at_ct": "2026-12-02T23:40:06-06:00",
  "repo_url": "https://github.com/AAaali2292/ercot-forecast-updated",
  "latest_forecast": {
   "target_date": "2026-12-04",
@@ -333,7 +333,11 @@
   "paired_days": 41,
   "interval_coverage_pct": 75.6,
   "direction_hit_pct": 84.6,
-  "direction_n": 39
+  "direction_n": 39,
+  "da_rt_mean": 2.06,
+  "da_rt_median": 2.06,
+  "da_rt_days_da_higher_pct": 100.0,
+  "da_rt_n": 1
  },
  "summary_all": {
   "n": 43,
@@ -371,7 +375,11 @@
   "paired_days": 43,
   "interval_coverage_pct": 76.7,
   "direction_hit_pct": 85.4,
-  "direction_n": 41
+  "direction_n": 41,
+  "da_rt_mean": 2.06,
+  "da_rt_median": 2.06,
+  "da_rt_days_da_higher_pct": 100.0,
+  "da_rt_n": 1
  },
  "scorecard": [
   {
@@ -2470,9 +2478,9 @@
    "seasonal_err_atc": 26.77,
    "seasonal_err_peak": 25.81,
    "seasonal_mae_hourly": 26.88,
-   "rt_atc": null,
-   "da_minus_rt": null,
-   "rt_coverage_pct": 91.7
+   "rt_atc": 17.48,
+   "da_minus_rt": 2.06,
+   "rt_coverage_pct": 97.9
   },
   {
    "target_date": "2026-12-03",
