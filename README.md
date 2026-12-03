@@ -11,19 +11,20 @@ A call for delivery day T can be made from the moment ERCOT publishes day-ahead 
 ## Live track record
 
 <!-- SCORECARD:START -->
-**41 live days scored** (2026-10-24 → 2026-12-03). Target: ERCOT DAM Hub Average, $/MWh. Error = forecast − actual.
+**42 live days scored** (2026-10-24 → 2026-12-04). Target: ERCOT DAM Hub Average, $/MWh. Error = forecast − actual.
 
 | Model | MAE daily avg | MAE peak HE15-20 | MAE hourly |
 |---|---|---|---|
-| **Hybrid (primary)** | $4.55 | $6.50 | $7.74 |
+| **Hybrid (primary)** | $4.45 | $6.49 | $7.70 |
 | Fundamental stack | $11.82 | $15.13 | $14.45 |
-| Benchmark: today's DAM | $8.27 | $11.31 | $12.09 |
-| Benchmark: same day last week | $12.19 | $14.55 | $15.34 |
+| Benchmark: today's DAM | $8.13 | $11.24 | $11.91 |
+| Benchmark: same day last week | $12.05 | $14.58 | $15.19 |
 
-Skill vs persistence (daily avg): **45.0%** · beat persistence on 28/41 days · direction of change called 84.6% (39 days) · 80% interval coverage 75.6%
+Skill vs persistence (daily avg): **45.3%** · beat persistence on 29/42 days · direction of change called 85.0% (40 days) · 80% interval coverage 76.2%
 
 | Day | Published (CT) | Forecast | Actual | Error | Today's DAM (benchmark) |
 |---|---|---|---|---|---|
+| 2026-12-04 | 2026-12-02 16:45 | $28.08 | $27.77 | 0.31 | $25.29 |
 | 2026-12-03 | 2026-12-01 17:13 | $23.44 | $25.29 | -1.85 | $19.54 |
 | 2026-12-02 | 2026-11-30 13:44 | $18.59 | $19.54 | -0.95 | $20.28 |
 | 2026-12-01 | 2026-11-29 13:07 | $20.84 | $20.28 | 0.57 | $15.39 |
@@ -37,7 +38,6 @@ Skill vs persistence (daily avg): **45.0%** · beat persistence on 28/41 days ·
 | 2026-11-23 | 2026-11-21 13:45 | $38.60 | $28.73 | 9.86 | $21.51 |
 | 2026-11-22 | 2026-11-20 13:02 | $31.48 | $21.51 | 9.98 | $18.76 |
 | 2026-11-21 | 2026-11-19 13:27 | $21.22 | $18.76 | 2.46 | $16.18 |
-| 2026-11-20 | 2026-11-18 13:22 | $19.56 | $16.18 | 3.38 | $28.67 |
 <!-- SCORECARD:END -->
 
 *Updated automatically. Only calls stamped before the 10:00 CT market close are counted. Error = forecast − actual, $/MWh.*
