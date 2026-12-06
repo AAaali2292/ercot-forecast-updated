@@ -1,38 +1,38 @@
 {
-  "generated_at_ct": "2026-11-29T11:53:10-06:00",
+  "generated_at_ct": "2026-12-06T11:53:56-06:00",
   "label": "SIMULATED BACKTEST",
   "requested_days": 60,
   "method": "Walk-forward backtest of the hybrid model. SIMULATED - never mixed with the live record.",
   "status": "ok",
   "n_days": 60,
-  "first_date": "2026-09-30",
-  "last_date": "2026-11-28",
+  "first_date": "2026-10-07",
+  "last_date": "2026-12-05",
   "training_weather": "Open-Meteo previous-day forecasts",
   "mae_atc": {
-    "hybrid": 5.74,
-    "persistence": 9.66,
-    "seasonal": 11.69
+    "hybrid": 5.39,
+    "persistence": 9.03,
+    "seasonal": 12.37
   },
   "mae_peak": {
-    "hybrid": 9.03,
-    "persistence": 13.03,
-    "seasonal": 16.02
+    "hybrid": 8.33,
+    "persistence": 13.21,
+    "seasonal": 16.25
   },
   "mae_hourly": {
-    "hybrid": 8.56,
-    "persistence": 12.39,
-    "seasonal": 15.16
+    "hybrid": 8.32,
+    "persistence": 12.17,
+    "seasonal": 15.48
   },
-  "bias_atc_hybrid": -0.6,
-  "interval_coverage_pct": 70.0,
-  "direction_hit_pct": 84.7,
-  "days_beat_persistence": 45,
-  "skill_vs_persistence_atc_pct": 40.6,
-  "skill_vs_persistence_hourly_pct": 30.9,
+  "bias_atc_hybrid": 0.11,
+  "interval_coverage_pct": 75.0,
+  "direction_hit_pct": 86.2,
+  "days_beat_persistence": 43,
+  "skill_vs_persistence_atc_pct": 40.3,
+  "skill_vs_persistence_hourly_pct": 31.6,
   "feeds": {
     "Open-Meteo previous-day forecasts": {
       "status": "OK",
-      "detail": "5256 hours, 2026-04-24 to 2026-11-29",
+      "detail": "5256 hours, 2026-05-01 to 2026-12-06",
       "rows": 5256
     }
   }
