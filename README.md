@@ -11,19 +11,20 @@ A call for delivery day T can be made from the moment ERCOT publishes day-ahead 
 ## Live track record
 
 <!-- SCORECARD:START -->
-**44 live days scored** (2026-10-24 → 2026-12-06). Target: ERCOT DAM Hub Average, $/MWh. Error = forecast − actual.
+**45 live days scored** (2026-10-24 → 2026-12-07). Target: ERCOT DAM Hub Average, $/MWh. Error = forecast − actual.
 
 | Model | MAE daily avg | MAE peak HE15-20 | MAE hourly |
 |---|---|---|---|
-| **Hybrid (primary)** | $4.35 | $6.43 | $7.55 |
-| Fundamental stack | $11.62 | $14.78 | $14.12 |
-| Benchmark: today's DAM | $8.07 | $11.26 | $11.73 |
-| Benchmark: same day last week | $11.81 | $14.59 | $15.03 |
+| **Hybrid (primary)** | $4.32 | $6.49 | $7.56 |
+| Fundamental stack | $11.50 | $14.80 | $14.15 |
+| Benchmark: today's DAM | $8.33 | $11.68 | $11.91 |
+| Benchmark: same day last week | $11.95 | $14.93 | $15.14 |
 
-Skill vs persistence (daily avg): **46.1%** · beat persistence on 31/44 days · direction of change called 85.7% (42 days) · 80% interval coverage 77.3%
+Skill vs persistence (daily avg): **48.1%** · beat persistence on 32/45 days · direction of change called 86.0% (43 days) · 80% interval coverage 77.8%
 
 | Day | Published (CT) | Forecast | Actual | Error | Today's DAM (benchmark) |
 |---|---|---|---|---|---|
+| 2026-12-07 | 2026-12-05 13:13 | $30.10 | $33.38 | -3.28 | $13.85 |
 | 2026-12-06 | 2026-12-04 13:40 | $15.73 | $13.85 | 1.88 | $23.89 |
 | 2026-12-05 | 2026-12-03 14:19 | $26.61 | $23.89 | 2.71 | $27.77 |
 | 2026-12-04 | 2026-12-02 16:45 | $28.08 | $27.77 | 0.31 | $25.29 |
@@ -37,7 +38,6 @@ Skill vs persistence (daily avg): **46.1%** · beat persistence on 31/44 days ·
 | 2026-11-26 | 2026-11-24 13:33 | $44.96 | $34.21 | 10.75 | $46.31 |
 | 2026-11-25 | 2026-11-23 12:45 | $41.14 | $46.31 | -5.17 | $41.76 |
 | 2026-11-24 | 2026-11-22 15:50 | $40.78 | $41.76 | -0.98 | $28.73 |
-| 2026-11-23 | 2026-11-21 13:45 | $38.60 | $28.73 | 9.86 | $21.51 |
 <!-- SCORECARD:END -->
 
 *Updated automatically. Only calls stamped before the 10:00 CT market close are counted. Error = forecast − actual, $/MWh.*
