@@ -1,5 +1,5 @@
 {
- "generated_at_ct": "2026-12-09T06:49:26-06:00",
+ "generated_at_ct": "2026-12-09T12:29:13-06:00",
  "repo_url": "https://github.com/AAaali2292/ercot-forecast-updated",
  "latest_forecast": {
   "target_date": "2026-12-10",
@@ -2895,7 +2895,7 @@
    "seasonal_mae_hourly": 10.91,
    "rt_atc": null,
    "da_minus_rt": null,
-   "rt_coverage_pct": null
+   "rt_coverage_pct": 51.0
   }
  ],
  "detail": {
