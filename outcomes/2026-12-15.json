@@ -1,12 +1,12 @@
 {
   "target_date": "2026-12-15",
-  "captured_at_ct": "2026-12-15T19:36:49-06:00",
-  "intervals": 78,
+  "captured_at_ct": "2026-12-15T20:39:34-06:00",
+  "intervals": 82,
   "expected_intervals": 96,
-  "coverage_pct": 81.2,
+  "coverage_pct": 85.4,
   "rt": {
-    "atc": 25.93,
-    "peak": null,
+    "atc": 26.12,
+    "peak": 20.63,
     "max": 87.19,
     "min": 3.27,
     "n_intervals_over_200": 0,
@@ -32,15 +32,16 @@
     "17": 17.69,
     "18": 32.55,
     "19": 31.15,
-    "20": 30.54
+    "20": 29.89,
+    "21": 30.3
   },
   "fundamentals": {
-    "intervals": 234,
-    "coverage_pct": 81.2,
+    "intervals": 247,
+    "coverage_pct": 85.8,
     "peak_load_mw": 65387.0,
     "peak_net_load_mw": 56758.0,
     "min_net_load_mw": 14077.0,
-    "wind_peak_block_mw": 12034.0,
-    "solar_peak_block_mw": 11758.0
+    "wind_peak_block_mw": 12607.0,
+    "solar_peak_block_mw": 10778.0
   }
 }
