@@ -1,290 +1,290 @@
 {
- "generated_at_ct": "2026-12-23T11:50:45-06:00",
+ "generated_at_ct": "2026-12-23T13:17:33-06:00",
  "repo_url": "https://github.com/AAaali2292/ercot-forecast-updated",
  "latest_forecast": {
-  "target_date": "2026-12-24",
-  "generated_at_ct": "2026-12-22T13:37:12-06:00",
-  "saved_at_ct": "2026-12-22T13:37:24-06:00",
-  "dam_close_ct": "2026-12-23T10:00:00-06:00",
+  "target_date": "2026-12-25",
+  "generated_at_ct": "2026-12-23T13:16:55-06:00",
+  "saved_at_ct": "2026-12-23T13:17:32-06:00",
+  "dam_close_ct": "2026-12-24T10:00:00-06:00",
   "pre_close": true,
   "live": true,
-  "code_version": "9fec73a",
-  "run_url": "https://github.com/AAaali2292/ercot-forecast-updated/actions/runs/51150945003",
+  "code_version": "97b3eda",
+  "run_url": "https://github.com/AAaali2292/ercot-forecast-updated/actions/runs/51416552486",
   "training_weather_fallback": false,
   "primary_model": "hybrid",
   "primary_is_fallback": false,
   "summary": {
    "hybrid": {
-    "atc": 20.28,
-    "peak": 17.09,
-    "onpeak": 16.35,
-    "max": 33.41
+    "atc": 16.86,
+    "peak": 12.11,
+    "onpeak": 14.65,
+    "max": 31.63
    },
    "stack": {
-    "atc": 28.2,
-    "peak": 27.6,
-    "onpeak": 27.47,
-    "max": 35.52
+    "atc": 21.96,
+    "peak": 20.56,
+    "onpeak": 21.12,
+    "max": 24.15
    },
    "persistence": {
-    "atc": 14.52,
-    "peak": 16.81,
-    "onpeak": 12.88,
-    "max": 33.1
+    "atc": 27.88,
+    "peak": 22.36,
+    "onpeak": 22.44,
+    "max": 45.73
    },
    "seasonal": {
-    "atc": 26.22,
-    "peak": 24.22,
-    "onpeak": 23.24,
-    "max": 42.12
+    "atc": 26.64,
+    "peak": 29.73,
+    "onpeak": 25.91,
+    "max": 46.78
    }
   },
   "hourly": [
    {
     "he": 1,
-    "hybrid": 33.15,
-    "stack": 35.52,
-    "persistence": 15.41,
-    "seasonal": 33.72,
-    "hybrid_p10": 24.9,
-    "hybrid_p90": 40.61
+    "hybrid": 24.61,
+    "stack": 24.15,
+    "persistence": 37.9,
+    "seasonal": 19.35,
+    "hybrid_p10": 16.36,
+    "hybrid_p90": 33.21
    },
    {
     "he": 2,
-    "hybrid": 32.89,
-    "stack": 30.11,
-    "persistence": 13.7,
-    "seasonal": 34.46,
-    "hybrid_p10": 24.64,
-    "hybrid_p90": 40.35
+    "hybrid": 23.98,
+    "stack": 24.15,
+    "persistence": 41.22,
+    "seasonal": 19.74,
+    "hybrid_p10": 15.73,
+    "hybrid_p90": 32.58
    },
    {
     "he": 3,
-    "hybrid": 32.3,
-    "stack": 30.11,
-    "persistence": 11.99,
-    "seasonal": 34.05,
-    "hybrid_p10": 24.05,
-    "hybrid_p90": 39.76
+    "hybrid": 22.97,
+    "stack": 24.07,
+    "persistence": 42.39,
+    "seasonal": 20.31,
+    "hybrid_p10": 14.72,
+    "hybrid_p90": 31.57
    },
    {
     "he": 4,
-    "hybrid": 31.74,
-    "stack": 29.18,
-    "persistence": 10.67,
-    "seasonal": 32.4,
-    "hybrid_p10": 23.49,
-    "hybrid_p90": 39.2
+    "hybrid": 21.2,
+    "stack": 23.9,
+    "persistence": 45.69,
+    "seasonal": 22.01,
+    "hybrid_p10": 12.95,
+    "hybrid_p90": 29.8
    },
    {
     "he": 5,
-    "hybrid": 31.35,
-    "stack": 29.18,
-    "persistence": 10.96,
-    "seasonal": 35.98,
-    "hybrid_p10": 23.1,
-    "hybrid_p90": 38.81
+    "hybrid": 22.83,
+    "stack": 23.98,
+    "persistence": 43.94,
+    "seasonal": 24.41,
+    "hybrid_p10": 14.58,
+    "hybrid_p90": 31.43
    },
    {
     "he": 6,
-    "hybrid": 33.41,
-    "stack": 28.97,
-    "persistence": 13.45,
-    "seasonal": 42.12,
-    "hybrid_p10": 25.16,
-    "hybrid_p90": 40.87
+    "hybrid": 25.68,
+    "stack": 23.98,
+    "persistence": 45.73,
+    "seasonal": 27.79,
+    "hybrid_p10": 17.43,
+    "hybrid_p90": 34.28
    },
    {
     "he": 7,
-    "hybrid": 30.75,
-    "stack": 28.66,
-    "persistence": 16.87,
-    "seasonal": 40.49,
-    "hybrid_p10": 22.55,
-    "hybrid_p90": 36.81
+    "hybrid": 31.63,
+    "stack": 23.9,
+    "persistence": 40.68,
+    "seasonal": 31.31,
+    "hybrid_p10": 24.25,
+    "hybrid_p90": 38.21
    },
    {
     "he": 8,
-    "hybrid": 27.53,
-    "stack": 28.14,
-    "persistence": 17.83,
-    "seasonal": 41.47,
-    "hybrid_p10": 19.33,
-    "hybrid_p90": 33.59
+    "hybrid": 31.42,
+    "stack": 23.81,
+    "persistence": 38.39,
+    "seasonal": 32.32,
+    "hybrid_p10": 24.04,
+    "hybrid_p90": 38.0
    },
    {
     "he": 9,
-    "hybrid": 17.14,
-    "stack": 27.62,
-    "persistence": 6.97,
-    "seasonal": 21.52,
-    "hybrid_p10": 8.94,
-    "hybrid_p90": 23.2
+    "hybrid": 21.83,
+    "stack": 23.3,
+    "persistence": 23.97,
+    "seasonal": 21.88,
+    "hybrid_p10": 14.45,
+    "hybrid_p90": 28.41
    },
    {
     "he": 10,
-    "hybrid": 9.92,
-    "stack": 27.02,
-    "persistence": 1.07,
-    "seasonal": 15.53,
-    "hybrid_p10": 1.72,
-    "hybrid_p90": 15.98
+    "hybrid": 15.43,
+    "stack": 22.79,
+    "persistence": 15.96,
+    "seasonal": 14.04,
+    "hybrid_p10": 8.05,
+    "hybrid_p90": 22.01
    },
    {
     "he": 11,
-    "hybrid": 8.79,
-    "stack": 26.93,
-    "persistence": 0.29,
-    "seasonal": 14.39,
-    "hybrid_p10": 0.59,
-    "hybrid_p90": 14.85
+    "hybrid": 10.37,
+    "stack": 22.37,
+    "persistence": 14.17,
+    "seasonal": 12.22,
+    "hybrid_p10": 2.99,
+    "hybrid_p90": 16.95
    },
    {
     "he": 12,
-    "hybrid": 7.8,
-    "stack": 26.9,
-    "persistence": -0.11,
-    "seasonal": 14.93,
-    "hybrid_p10": -0.4,
-    "hybrid_p90": 13.86
+    "hybrid": 6.76,
+    "stack": 21.69,
+    "persistence": 12.0,
+    "seasonal": 11.45,
+    "hybrid_p10": -0.62,
+    "hybrid_p90": 13.34
    },
    {
     "he": 13,
-    "hybrid": 7.74,
-    "stack": 26.86,
-    "persistence": 0.19,
-    "seasonal": 15.06,
-    "hybrid_p10": -0.46,
-    "hybrid_p90": 13.8
+    "hybrid": 4.83,
+    "stack": 21.44,
+    "persistence": 9.07,
+    "seasonal": 12.01,
+    "hybrid_p10": -2.55,
+    "hybrid_p90": 11.41
    },
    {
     "he": 14,
-    "hybrid": 7.66,
-    "stack": 26.88,
-    "persistence": 1.56,
-    "seasonal": 12.95,
-    "hybrid_p10": -0.54,
-    "hybrid_p90": 13.72
+    "hybrid": 3.44,
+    "stack": 10.04,
+    "persistence": 6.42,
+    "seasonal": 11.63,
+    "hybrid_p10": -3.94,
+    "hybrid_p90": 10.02
    },
    {
     "he": 15,
-    "hybrid": 5.69,
-    "stack": 26.88,
-    "persistence": 1.89,
-    "seasonal": 12.38,
-    "hybrid_p10": -9.38,
-    "hybrid_p90": 11.34
+    "hybrid": -1.05,
+    "stack": 10.04,
+    "persistence": 5.64,
+    "seasonal": 12.0,
+    "hybrid_p10": -14.84,
+    "hybrid_p90": 4.6
    },
    {
     "he": 16,
-    "hybrid": 1.2,
-    "stack": 27.0,
-    "persistence": 1.95,
-    "seasonal": 11.18,
-    "hybrid_p10": -13.87,
-    "hybrid_p90": 6.85
+    "hybrid": -0.73,
+    "stack": 22.03,
+    "persistence": 5.01,
+    "seasonal": 13.72,
+    "hybrid_p10": -14.52,
+    "hybrid_p90": 4.92
    },
    {
     "he": 17,
-    "hybrid": 12.87,
-    "stack": 27.42,
-    "persistence": 12.42,
-    "seasonal": 25.61,
-    "hybrid_p10": -2.2,
-    "hybrid_p90": 18.52
+    "hybrid": 9.15,
+    "stack": 22.79,
+    "persistence": 16.75,
+    "seasonal": 23.18,
+    "hybrid_p10": -4.64,
+    "hybrid_p90": 14.8
    },
    {
     "he": 18,
-    "hybrid": 27.34,
-    "stack": 28.14,
-    "persistence": 25.43,
-    "seasonal": 34.75,
-    "hybrid_p10": 12.27,
-    "hybrid_p90": 32.99
+    "hybrid": 25.75,
+    "stack": 23.13,
+    "persistence": 35.77,
+    "seasonal": 42.56,
+    "hybrid_p10": 11.96,
+    "hybrid_p90": 31.4
    },
    {
     "he": 19,
-    "hybrid": 28.33,
-    "stack": 28.14,
-    "persistence": 29.33,
-    "seasonal": 31.3,
-    "hybrid_p10": 13.26,
-    "hybrid_p90": 33.98
+    "hybrid": 20.28,
+    "stack": 22.75,
+    "persistence": 35.4,
+    "seasonal": 41.83,
+    "hybrid_p10": 6.49,
+    "hybrid_p90": 25.93
    },
    {
     "he": 20,
-    "hybrid": 27.11,
-    "stack": 28.04,
-    "persistence": 29.86,
-    "seasonal": 30.08,
-    "hybrid_p10": 12.04,
-    "hybrid_p90": 32.76
+    "hybrid": 19.27,
+    "stack": 22.62,
+    "persistence": 35.62,
+    "seasonal": 45.1,
+    "hybrid_p10": 5.48,
+    "hybrid_p90": 24.92
    },
    {
     "he": 21,
-    "hybrid": 23.12,
-    "stack": 27.52,
-    "persistence": 28.77,
-    "seasonal": 25.95,
-    "hybrid_p10": 0.74,
-    "hybrid_p90": 29.41
+    "hybrid": 18.16,
+    "stack": 22.62,
+    "persistence": 34.04,
+    "seasonal": 44.6,
+    "hybrid_p10": -4.22,
+    "hybrid_p90": 24.45
    },
    {
     "he": 22,
-    "hybrid": 18.59,
-    "stack": 27.31,
-    "persistence": 31.78,
-    "seasonal": 24.27,
-    "hybrid_p10": -3.79,
-    "hybrid_p90": 24.88
+    "hybrid": 17.87,
+    "stack": 22.62,
+    "persistence": 30.17,
+    "seasonal": 44.74,
+    "hybrid_p10": -4.51,
+    "hybrid_p90": 24.16
    },
    {
     "he": 23,
-    "hybrid": 16.29,
-    "stack": 27.21,
-    "persistence": 33.1,
-    "seasonal": 22.78,
-    "hybrid_p10": -6.09,
-    "hybrid_p90": 22.58
+    "hybrid": 15.9,
+    "stack": 22.54,
+    "persistence": 28.05,
+    "seasonal": 46.78,
+    "hybrid_p10": -6.48,
+    "hybrid_p90": 22.19
    },
    {
     "he": 24,
-    "hybrid": 14.09,
-    "stack": 27.02,
-    "persistence": 33.05,
-    "seasonal": 22.01,
-    "hybrid_p10": -8.29,
-    "hybrid_p90": 20.38
+    "hybrid": 13.16,
+    "stack": 22.37,
+    "persistence": 25.19,
+    "seasonal": 44.43,
+    "hybrid_p10": -9.22,
+    "hybrid_p90": 19.45
    }
   ],
   "intervals": {
-   "atc_p10": 13.06,
-   "atc_p90": 23.03,
-   "peak_p10": 3.8,
-   "peak_p90": 21.7
+   "atc_p10": 10.26,
+   "atc_p90": 20.01,
+   "peak_p10": 1.49,
+   "peak_p90": 16.72
   },
-  "dam_known_through": "2026-12-23",
+  "dam_known_through": "2026-12-24",
   "model_errors": {},
   "market": "ERCOT day-ahead market, Hub Average (HB_HUBAVG) settlement point price",
   "stack": {
    "summary": {
-    "peak_p10": 27.39,
-    "peak_p90": 27.91,
+    "peak_p10": 13.03,
+    "peak_p90": 22.91,
     "p_scarcity": 0.0,
-    "peak_load_mw": 58725.0,
-    "peak_net_load_mw": 54741.0,
-    "wind_peak_block_mw": 9474.0,
-    "solar_peak_block_mw": 7975.0,
-    "gas_burn_bcfd": 4.08,
-    "implied_heat_rate": 8.52,
-    "spark_spread_7": 2.41,
+    "peak_load_mw": 59669.0,
+    "peak_net_load_mw": 39288.0,
+    "wind_peak_block_mw": 27205.0,
+    "solar_peak_block_mw": 7878.0,
+    "gas_burn_bcfd": 3.38,
+    "implied_heat_rate": 7.83,
+    "spark_spread_7": -0.3,
     "marginal_unit_peak": "CCGT",
-    "max_temp_f": 54.6
+    "max_temp_f": 64.0
    },
    "inputs": {
-    "gas_price": 3.29,
+    "gas_price": 2.7,
     "gas_source": "EIA Henry Hub spot",
-    "gas_as_of": "2026-12-15",
+    "gas_as_of": "2026-12-22",
     "installed_mw": {
      "storage": 21136.0,
      "solar": 40812.0,
@@ -297,9 +297,9 @@
     },
     "load_model_source": "EIA-930",
     "load_model_hours": 2228,
-    "load_model_mape_pct": 2.189,
-    "wind_bias_k": 1.038,
-    "solar_bias_k": 0.976,
+    "load_model_mape_pct": 2.201,
+    "wind_bias_k": 1.142,
+    "solar_bias_k": 0.983,
     "n_sims": 400
    }
   },
@@ -308,44 +308,23 @@
    "training_weather": "Open-Meteo previous-day forecasts (no look-ahead)",
    "rolling_cv": {
     "days": 28,
-    "hourly_mae": 6.39,
-    "daily_avg_mae": 3.76
+    "hourly_mae": 6.3,
+    "daily_avg_mae": 3.65
    },
    "change_basis": "tomorrow and today: live NWP (archive unavailable)",
    "hours_filled_from_persistence": [],
    "clamped_inputs": [
     {
-     "block": "night",
-     "feature": "dd",
-     "hours": 1,
-     "train_min": 0.001,
-     "train_max": 30.283,
-     "live_values": [
-      30.38
-     ]
-    },
-    {
-     "block": "night",
+     "block": "evening",
      "feature": "d_dd",
-     "hours": 3,
-     "train_min": -13.715,
-     "train_max": 19.056,
+     "hours": 4,
+     "train_min": -12.085,
+     "train_max": 24.485,
      "live_values": [
-      23.263,
-      23.317,
-      21.65
-     ]
-    },
-    {
-     "block": "night",
-     "feature": "d_wind_cf",
-     "hours": 3,
-     "train_min": -0.5993,
-     "train_max": 0.6019,
-     "live_values": [
-      -0.6218,
-      -0.6665,
-      -0.6959
+      -16.437,
+      -17.509,
+      -18.245,
+      -18.847
      ]
     }
    ]
@@ -357,7 +336,7 @@
    },
    "ERCOT prices (dashboard)": {
     "status": "OK",
-    "detail": "RT 54 intervals [2026-12-22]; DAM 24 hours [2026-12-22]"
+    "detail": "RT 52 intervals [2026-12-23]; DAM 24 hours [2026-12-23]"
    },
    "DAM cross-check dashboard vs MIS": {
     "status": "OK",
@@ -365,121 +344,121 @@
    },
    "Open-Meteo NWP (live)": {
     "status": "OK",
-    "detail": "2304 hours, 09-20 to 12-25"
+    "detail": "2304 hours, 09-21 to 12-26"
    },
    "Open-Meteo previous-day forecasts": {
     "status": "OK",
-    "detail": "3816 hours, 2026-07-17 to 2026-12-23"
+    "detail": "3816 hours, 2026-07-18 to 2026-12-24"
    },
    "Hybrid inputs outside training range": {
     "status": "WARN",
-    "detail": "night:dd x1; night:d_dd x3; night:d_wind_cf x3"
+    "detail": "evening:d_dd x4"
    },
    "Hybrid model": {
     "status": "OK",
-    "detail": "trained on 120 days through 2026-12-23; training weather: Open-Meteo previous-day forecasts (no look-ahead); rolling CV {'days': 28, 'hourly_mae': 6.39, 'daily_avg_mae': 3.76}"
+    "detail": "trained on 120 days through 2026-12-24; training weather: Open-Meteo previous-day forecasts (no look-ahead); rolling CV {'days': 28, 'hourly_mae': 6.3, 'daily_avg_mae': 3.65}"
    },
    "ERCOT fuel mix": {
     "status": "OK",
-    "detail": "452 intervals 12-21 00:00-12-22 13:35; installed gas 69,555 / wind 40,820 / solar 40,812 / storage 21,136 MW"
+    "detail": "448 intervals 12-22 00:00-12-23 13:15; installed gas 69,555 / wind 40,820 / solar 40,812 / storage 21,136 MW"
    },
    "EIA-930 ERCOT demand": {
     "status": "OK",
-    "detail": "2899 hours, 2026-08-23 to 2026-12-22"
+    "detail": "2899 hours, 2026-08-24 to 2026-12-23"
    },
    "Gas price": {
     "status": "OK",
-    "detail": "EIA Henry Hub spot $3.290/MMBtu (2026-12-15)"
+    "detail": "EIA Henry Hub spot $2.700/MMBtu (2026-12-22)"
    },
    "Load model": {
     "status": "OK",
-    "detail": "fit on 2228 hours from EIA-930; in-sample MAPE 2.19%"
+    "detail": "fit on 2228 hours from EIA-930; in-sample MAPE 2.20%"
    },
    "Renewable model": {
     "status": "OK",
-    "detail": "wind k=1.04, solar k=0.98; installed 40,820 MW wind / 40,812 MW solar"
+    "detail": "wind k=1.14, solar k=0.98; installed 40,820 MW wind / 40,812 MW solar"
    }
   }
  },
  "summary_live": {
-  "n": 61,
+  "n": 62,
   "first_date": "2026-10-24",
-  "last_date": "2026-12-23",
+  "last_date": "2026-12-24",
   "n_fallback": 0,
   "n_training_weather_fallback": 1,
   "n_provisional": 0,
   "n_unscorable": 0,
-  "hybrid_mae_atc": 4.02,
-  "hybrid_mae_peak": 6.11,
-  "hybrid_mae_hourly": 7.11,
-  "hybrid_n": 61,
-  "stack_mae_atc": 9.35,
-  "stack_mae_peak": 12.19,
-  "stack_mae_hourly": 13.05,
-  "stack_n": 59,
-  "persistence_mae_atc": 7.59,
-  "persistence_mae_peak": 10.58,
-  "persistence_mae_hourly": 11.24,
-  "persistence_n": 61,
-  "seasonal_mae_atc": 11.19,
-  "seasonal_mae_peak": 13.74,
-  "seasonal_mae_hourly": 13.91,
-  "seasonal_n": 61,
-  "primary_mae_atc": 4.02,
-  "paired_primary_mae_atc": 4.02,
-  "paired_persistence_mae_atc": 7.59,
-  "primary_mae_hourly": 7.11,
-  "primary_bias_atc": 0.4,
-  "primary_rmse_atc": 5.58,
-  "skill_vs_persistence_atc_pct": 47.0,
-  "skill_vs_persistence_hourly_pct": 36.7,
-  "days_beat_persistence": 46,
-  "paired_days": 61,
-  "interval_coverage_pct": 78.7,
-  "direction_hit_pct": 87.9,
-  "direction_n": 58,
+  "hybrid_mae_atc": 4.08,
+  "hybrid_mae_peak": 6.09,
+  "hybrid_mae_hourly": 7.12,
+  "hybrid_n": 62,
+  "stack_mae_atc": 9.2,
+  "stack_mae_peak": 12.08,
+  "stack_mae_hourly": 13.01,
+  "stack_n": 60,
+  "persistence_mae_atc": 7.68,
+  "persistence_mae_peak": 10.5,
+  "persistence_mae_hourly": 11.29,
+  "persistence_n": 62,
+  "seasonal_mae_atc": 11.04,
+  "seasonal_mae_peak": 13.55,
+  "seasonal_mae_hourly": 13.77,
+  "seasonal_n": 62,
+  "primary_mae_atc": 4.08,
+  "paired_primary_mae_atc": 4.08,
+  "paired_persistence_mae_atc": 7.68,
+  "primary_mae_hourly": 7.12,
+  "primary_bias_atc": 0.27,
+  "primary_rmse_atc": 5.61,
+  "skill_vs_persistence_atc_pct": 46.9,
+  "skill_vs_persistence_hourly_pct": 36.9,
+  "days_beat_persistence": 47,
+  "paired_days": 62,
+  "interval_coverage_pct": 77.4,
+  "direction_hit_pct": 88.1,
+  "direction_n": 59,
   "da_rt_mean": 1.81,
   "da_rt_median": 1.81,
   "da_rt_days_da_higher_pct": 100.0,
   "da_rt_n": 2
  },
  "summary_all": {
-  "n": 63,
+  "n": 64,
   "first_date": "2026-10-22",
-  "last_date": "2026-12-23",
+  "last_date": "2026-12-24",
   "n_fallback": 0,
   "n_training_weather_fallback": 1,
   "n_provisional": 0,
   "n_unscorable": 0,
-  "hybrid_mae_atc": 4.05,
-  "hybrid_mae_peak": 6.25,
-  "hybrid_mae_hourly": 7.1,
-  "hybrid_n": 63,
-  "stack_mae_atc": 9.28,
-  "stack_mae_peak": 12.3,
-  "stack_mae_hourly": 12.96,
-  "stack_n": 61,
-  "persistence_mae_atc": 7.68,
-  "persistence_mae_peak": 10.83,
-  "persistence_mae_hourly": 11.24,
-  "persistence_n": 63,
-  "seasonal_mae_atc": 11.07,
-  "seasonal_mae_peak": 13.83,
-  "seasonal_mae_hourly": 13.76,
-  "seasonal_n": 63,
-  "primary_mae_atc": 4.05,
-  "paired_primary_mae_atc": 4.05,
-  "paired_persistence_mae_atc": 7.68,
-  "primary_mae_hourly": 7.1,
-  "primary_bias_atc": 0.54,
-  "primary_rmse_atc": 5.56,
-  "skill_vs_persistence_atc_pct": 47.2,
-  "skill_vs_persistence_hourly_pct": 36.8,
-  "days_beat_persistence": 48,
-  "paired_days": 63,
-  "interval_coverage_pct": 79.4,
-  "direction_hit_pct": 88.3,
-  "direction_n": 60,
+  "hybrid_mae_atc": 4.1,
+  "hybrid_mae_peak": 6.24,
+  "hybrid_mae_hourly": 7.11,
+  "hybrid_n": 64,
+  "stack_mae_atc": 9.14,
+  "stack_mae_peak": 12.19,
+  "stack_mae_hourly": 12.93,
+  "stack_n": 62,
+  "persistence_mae_atc": 7.76,
+  "persistence_mae_peak": 10.75,
+  "persistence_mae_hourly": 11.29,
+  "persistence_n": 64,
+  "seasonal_mae_atc": 10.92,
+  "seasonal_mae_peak": 13.64,
+  "seasonal_mae_hourly": 13.62,
+  "seasonal_n": 64,
+  "primary_mae_atc": 4.1,
+  "paired_primary_mae_atc": 4.1,
+  "paired_persistence_mae_atc": 7.76,
+  "primary_mae_hourly": 7.11,
+  "primary_bias_atc": 0.42,
+  "primary_rmse_atc": 5.6,
+  "skill_vs_persistence_atc_pct": 47.1,
+  "skill_vs_persistence_hourly_pct": 37.0,
+  "days_beat_persistence": 49,
+  "paired_days": 64,
+  "interval_coverage_pct": 78.1,
+  "direction_hit_pct": 88.5,
+  "direction_n": 61,
   "da_rt_mean": 1.81,
   "da_rt_median": 1.81,
   "da_rt_days_da_higher_pct": 100.0,
@@ -3635,6 +3614,56 @@
    "rt_atc": null,
    "da_minus_rt": null,
    "rt_coverage_pct": 33.3
+  },
+  {
+   "target_date": "2026-12-24",
+   "generated_at_ct": "2026-12-22T13:37:12-06:00",
+   "saved_at_ct": "2026-12-22T13:37:24-06:00",
+   "dam_close_ct": "2026-12-23T10:00:00-06:00",
+   "live": true,
+   "git_sha": "9fec73a",
+   "run_url": "https://github.com/AAaali2292/ercot-forecast-updated/actions/runs/51150945003",
+   "primary_model": "hybrid",
+   "primary_is_fallback": false,
+   "training_weather_fallback": false,
+   "actual_source": "ercot-mis-daily",
+   "actual_official": true,
+   "n_hours": 24,
+   "n_filled": 0,
+   "status": "scored",
+   "act_atc": 27.88,
+   "act_peak": 22.36,
+   "act_onpeak": 22.44,
+   "act_max": 45.73,
+   "fc_atc": 20.28,
+   "fc_peak": 17.09,
+   "fc_onpeak": 16.35,
+   "fc_atc_p10": 13.06,
+   "fc_atc_p90": 23.03,
+   "err_atc": -7.6,
+   "err_peak": -5.27,
+   "mae_hourly": 7.71,
+   "in_interval": 0,
+   "direction_hit": 1.0,
+   "hybrid_atc": 20.28,
+   "hybrid_err_atc": -7.6,
+   "hybrid_err_peak": -5.27,
+   "hybrid_mae_hourly": 7.71,
+   "stack_atc": 28.2,
+   "stack_err_atc": 0.32,
+   "stack_err_peak": 5.24,
+   "stack_mae_hourly": 11.05,
+   "persistence_atc": 14.52,
+   "persistence_err_atc": -13.36,
+   "persistence_err_peak": -5.55,
+   "persistence_mae_hourly": 14.57,
+   "seasonal_atc": 26.22,
+   "seasonal_err_atc": -1.66,
+   "seasonal_err_peak": 1.85,
+   "seasonal_mae_hourly": 5.03,
+   "rt_atc": null,
+   "da_minus_rt": null,
+   "rt_coverage_pct": null
   }
  ],
  "detail": {
@@ -18883,6 +18912,248 @@
     "p10": 25.34,
     "p90": 54.01
    }
+  ],
+  "2026-12-24": [
+   {
+    "he": 1,
+    "actual": 37.9,
+    "hybrid": 33.15,
+    "stack": 35.52,
+    "persistence": 15.41,
+    "seasonal": 33.72,
+    "p10": 24.9,
+    "p90": 40.61
+   },
+   {
+    "he": 2,
+    "actual": 41.22,
+    "hybrid": 32.89,
+    "stack": 30.11,
+    "persistence": 13.7,
+    "seasonal": 34.46,
+    "p10": 24.64,
+    "p90": 40.35
+   },
+   {
+    "he": 3,
+    "actual": 42.39,
+    "hybrid": 32.3,
+    "stack": 30.11,
+    "persistence": 11.99,
+    "seasonal": 34.05,
+    "p10": 24.05,
+    "p90": 39.76
+   },
+   {
+    "he": 4,
+    "actual": 45.69,
+    "hybrid": 31.74,
+    "stack": 29.18,
+    "persistence": 10.67,
+    "seasonal": 32.4,
+    "p10": 23.49,
+    "p90": 39.2
+   },
+   {
+    "he": 5,
+    "actual": 43.94,
+    "hybrid": 31.35,
+    "stack": 29.18,
+    "persistence": 10.96,
+    "seasonal": 35.98,
+    "p10": 23.1,
+    "p90": 38.81
+   },
+   {
+    "he": 6,
+    "actual": 45.73,
+    "hybrid": 33.41,
+    "stack": 28.97,
+    "persistence": 13.45,
+    "seasonal": 42.12,
+    "p10": 25.16,
+    "p90": 40.87
+   },
+   {
+    "he": 7,
+    "actual": 40.68,
+    "hybrid": 30.75,
+    "stack": 28.66,
+    "persistence": 16.87,
+    "seasonal": 40.49,
+    "p10": 22.55,
+    "p90": 36.81
+   },
+   {
+    "he": 8,
+    "actual": 38.39,
+    "hybrid": 27.53,
+    "stack": 28.14,
+    "persistence": 17.83,
+    "seasonal": 41.47,
+    "p10": 19.33,
+    "p90": 33.59
+   },
+   {
+    "he": 9,
+    "actual": 23.97,
+    "hybrid": 17.14,
+    "stack": 27.62,
+    "persistence": 6.97,
+    "seasonal": 21.52,
+    "p10": 8.94,
+    "p90": 23.2
+   },
+   {
+    "he": 10,
+    "actual": 15.96,
+    "hybrid": 9.92,
+    "stack": 27.02,
+    "persistence": 1.07,
+    "seasonal": 15.53,
+    "p10": 1.72,
+    "p90": 15.98
+   },
+   {
+    "he": 11,
+    "actual": 14.17,
+    "hybrid": 8.79,
+    "stack": 26.93,
+    "persistence": 0.29,
+    "seasonal": 14.39,
+    "p10": 0.59,
+    "p90": 14.85
+   },
+   {
+    "he": 12,
+    "actual": 12.0,
+    "hybrid": 7.8,
+    "stack": 26.9,
+    "persistence": -0.11,
+    "seasonal": 14.93,
+    "p10": -0.4,
+    "p90": 13.86
+   },
+   {
+    "he": 13,
+    "actual": 9.07,
+    "hybrid": 7.74,
+    "stack": 26.86,
+    "persistence": 0.19,
+    "seasonal": 15.06,
+    "p10": -0.46,
+    "p90": 13.8
+   },
+   {
+    "he": 14,
+    "actual": 6.42,
+    "hybrid": 7.66,
+    "stack": 26.88,
+    "persistence": 1.56,
+    "seasonal": 12.95,
+    "p10": -0.54,
+    "p90": 13.72
+   },
+   {
+    "he": 15,
+    "actual": 5.64,
+    "hybrid": 5.69,
+    "stack": 26.88,
+    "persistence": 1.89,
+    "seasonal": 12.38,
+    "p10": -9.38,
+    "p90": 11.34
+   },
+   {
+    "he": 16,
+    "actual": 5.01,
+    "hybrid": 1.2,
+    "stack": 27.0,
+    "persistence": 1.95,
+    "seasonal": 11.18,
+    "p10": -13.87,
+    "p90": 6.85
+   },
+   {
+    "he": 17,
+    "actual": 16.75,
+    "hybrid": 12.87,
+    "stack": 27.42,
+    "persistence": 12.42,
+    "seasonal": 25.61,
+    "p10": -2.2,
+    "p90": 18.52
+   },
+   {
+    "he": 18,
+    "actual": 35.77,
+    "hybrid": 27.34,
+    "stack": 28.14,
+    "persistence": 25.43,
+    "seasonal": 34.75,
+    "p10": 12.27,
+    "p90": 32.99
+   },
+   {
+    "he": 19,
+    "actual": 35.4,
+    "hybrid": 28.33,
+    "stack": 28.14,
+    "persistence": 29.33,
+    "seasonal": 31.3,
+    "p10": 13.26,
+    "p90": 33.98
+   },
+   {
+    "he": 20,
+    "actual": 35.62,
+    "hybrid": 27.11,
+    "stack": 28.04,
+    "persistence": 29.86,
+    "seasonal": 30.08,
+    "p10": 12.04,
+    "p90": 32.76
+   },
+   {
+    "he": 21,
+    "actual": 34.04,
+    "hybrid": 23.12,
+    "stack": 27.52,
+    "persistence": 28.77,
+    "seasonal": 25.95,
+    "p10": 0.74,
+    "p90": 29.41
+   },
+   {
+    "he": 22,
+    "actual": 30.17,
+    "hybrid": 18.59,
+    "stack": 27.31,
+    "persistence": 31.78,
+    "seasonal": 24.27,
+    "p10": -3.79,
+    "p90": 24.88
+   },
+   {
+    "he": 23,
+    "actual": 28.05,
+    "hybrid": 16.29,
+    "stack": 27.21,
+    "persistence": 33.1,
+    "seasonal": 22.78,
+    "p10": -6.09,
+    "p90": 22.58
+   },
+   {
+    "he": 24,
+    "actual": 25.19,
+    "hybrid": 14.09,
+    "stack": 27.02,
+    "persistence": 33.05,
+    "seasonal": 22.01,
+    "p10": -8.29,
+    "p90": 20.38
+   }
   ]
  },
  "backtest": {
@@ -19821,5 +20092,5 @@
    }
   ]
  },
- "history_days": 357
+ "history_days": 358
 }
