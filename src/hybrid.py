@@ -14,7 +14,7 @@ moves away from it given the *forecast change* in the fundamentals:
     DAM[T,h] ~ DAM[T-1,h], mean DAM[T-1], DAM[T-7,h],
                degree-hours |T-65F| [T,h] and the change vs T-1,
                wind and solar capacity factor[T,h] and their change vs T-1,
-               weekend flags for T and T-1, hour-of-block dummies
+               weekend/holiday flags for T and T-1, hour-of-block dummies
 
 Fitted separately for four blocks of the day (night, morning, evening peak, late
 evening), because what moves a 3 a.m. price is not what moves a 7 p.m. price.
@@ -35,6 +35,7 @@ import numpy as np
 import pandas as pd
 
 from .config import CFG, Config
+from .holidays import is_off_day
 from .models import solar_forecast, wind_forecast
 
 BLOCKS = {"night": list(range(1, 7)), "morning": list(range(7, 15)),
@@ -97,7 +98,9 @@ def build_rows(targets: list[dt.date], dam: pd.DataFrame, wxh: pd.DataFrame) -> 
                 "wind_cf": float(wt["wind_cf"]), "solar_cf": float(wt["solar_cf"]),
                 "d_wind_cf": float(wt["wind_cf"] - wd["wind_cf"]),
                 "d_solar_cf": float(wt["solar_cf"] - wd["solar_cf"]),
-                "wknd_t": float(t.weekday() >= 5), "wknd_d": float(d1.weekday() >= 5),
+                # "weekend" = Saturday, Sunday or a market holiday (src.holidays); adopted
+                # 2026-12 after a replay test (backtest/holiday_test/summary.json).
+                "wknd_t": float(is_off_day(t)), "wknd_d": float(is_off_day(d1)),
                 "y": float(p.get((t, he), np.nan)),
             })
     df = pd.DataFrame(rows)
