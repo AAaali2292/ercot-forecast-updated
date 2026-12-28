@@ -1,0 +1,209 @@
+{
+  "generated_at_ct": "2026-12-28T04:28:40-06:00",
+  "label": "SIMULATED - holiday-flag test, not part of the live record",
+  "method": "Holiday-flag test: does the hybrid forecast holidays better if it knows about them?\n\nSIMULATED - this never touches the live record or the production model.\n\nCandidates (same rows, same hours, same model; only the two calendar flags differ)\n  v1    production hybrid: wknd_t / wknd_d = Saturday or Sunday\n  v1h   wknd_t / wknd_d = Saturday, Sunday OR a market holiday (src.holidays)\n\nReplayed day by day from 1 Jan 2025 to yesterday with the live information set\n(DAM up to T-1, the weather forecast for T as it stood ~24h earlier).\n\nDecision rule (written before the results are seen)\n  Adopt v1h if (a) its daily-average MAE on holiday days is lower than v1's, and\n  (b) its daily-average MAE over all test days is no worse than v1's by more than 1%.\n  Otherwise keep v1.",
+  "status": "ok",
+  "results": {
+    "all_days": {
+      "n_days": 725,
+      "persistence": {
+        "mae_atc": 9.36,
+        "mae_hourly": 13.1,
+        "mae_peak": 13.13,
+        "bias_atc": 0.01
+      },
+      "v1": {
+        "mae_atc": 6.6,
+        "mae_hourly": 9.53,
+        "mae_peak": 9.09,
+        "bias_atc": -2.11,
+        "direction_pct": 78.0,
+        "skill_vs_persistence_pct": 29.5
+      },
+      "v1h": {
+        "mae_atc": 6.58,
+        "mae_hourly": 9.52,
+        "mae_peak": 9.06,
+        "bias_atc": -2.1,
+        "direction_pct": 78.4,
+        "skill_vs_persistence_pct": 29.7
+      }
+    },
+    "holiday_days": {
+      "n_days": 14,
+      "persistence": {
+        "mae_atc": 6.75,
+        "mae_hourly": 8.11,
+        "mae_peak": 8.42,
+        "bias_atc": 4.15
+      },
+      "v1": {
+        "mae_atc": 4.66,
+        "mae_hourly": 6.76,
+        "mae_peak": 9.54,
+        "bias_atc": 3.12,
+        "direction_pct": 76.9,
+        "skill_vs_persistence_pct": 31.0
+      },
+      "v1h": {
+        "mae_atc": 4.04,
+        "mae_hourly": 6.2,
+        "mae_peak": 7.88,
+        "bias_atc": 1.2,
+        "direction_pct": 92.3,
+        "skill_vs_persistence_pct": 40.2
+      }
+    },
+    "day_after_holiday": {
+      "n_days": 14,
+      "persistence": {
+        "mae_atc": 5.39,
+        "mae_hourly": 7.33,
+        "mae_peak": 7.47,
+        "bias_atc": 1.35
+      },
+      "v1": {
+        "mae_atc": 2.97,
+        "mae_hourly": 4.83,
+        "mae_peak": 5.79,
+        "bias_atc": 0.6,
+        "direction_pct": 85.7,
+        "skill_vs_persistence_pct": 44.8
+      },
+      "v1h": {
+        "mae_atc": 3.28,
+        "mae_hourly": 5.06,
+        "mae_peak": 5.8,
+        "bias_atc": 1.74,
+        "direction_pct": 92.9,
+        "skill_vs_persistence_pct": 39.2
+      }
+    },
+    "other_days": {
+      "n_days": 699,
+      "persistence": {
+        "mae_atc": 9.5,
+        "mae_hourly": 13.31,
+        "mae_peak": 13.34,
+        "bias_atc": -0.06
+      },
+      "v1": {
+        "mae_atc": 6.71,
+        "mae_hourly": 9.67,
+        "mae_peak": 9.16,
+        "bias_atc": -2.24,
+        "direction_pct": 78.0,
+        "skill_vs_persistence_pct": 29.4
+      },
+      "v1h": {
+        "mae_atc": 6.69,
+        "mae_hourly": 9.67,
+        "mae_peak": 9.15,
+        "bias_atc": -2.22,
+        "direction_pct": 77.9,
+        "skill_vs_persistence_pct": 29.6
+      }
+    },
+    "each_holiday": [
+      {
+        "date": "2025-01-01",
+        "actual": 22.26,
+        "v1": 25.12,
+        "v1h": 24.15
+      },
+      {
+        "date": "2025-05-26",
+        "actual": 34.39,
+        "v1": 37.92,
+        "v1h": 32.4
+      },
+      {
+        "date": "2025-07-04",
+        "actual": 28.27,
+        "v1": 32.15,
+        "v1h": 28.83
+      },
+      {
+        "date": "2025-09-01",
+        "actual": 38.4,
+        "v1": 37.61,
+        "v1h": 33.74
+      },
+      {
+        "date": "2025-11-27",
+        "actual": 32.44,
+        "v1": 36.02,
+        "v1h": 34.89
+      },
+      {
+        "date": "2025-11-28",
+        "actual": 18.61,
+        "v1": 21.49,
+        "v1h": 21.71
+      },
+      {
+        "date": "2025-12-25",
+        "actual": 18.11,
+        "v1": 21.2,
+        "v1h": 20.22
+      },
+      {
+        "date": "2026-01-01",
+        "actual": 20.17,
+        "v1": 19.49,
+        "v1h": 18.54
+      },
+      {
+        "date": "2026-05-25",
+        "actual": 24.15,
+        "v1": 30.14,
+        "v1h": 26.3
+      },
+      {
+        "date": "2026-07-04",
+        "actual": 26.96,
+        "v1": 25.53,
+        "v1h": 25.41
+      },
+      {
+        "date": "2026-09-07",
+        "actual": 44.2,
+        "v1": 36.31,
+        "v1h": 34.19
+      },
+      {
+        "date": "2026-11-26",
+        "actual": 34.21,
+        "v1": 45.65,
+        "v1h": 43.73
+      },
+      {
+        "date": "2026-11-27",
+        "actual": 21.37,
+        "v1": 29.89,
+        "v1h": 29.84
+      },
+      {
+        "date": "2026-12-25",
+        "actual": 9.37,
+        "v1": 18.01,
+        "v1h": 15.77
+      }
+    ]
+  },
+  "decision": {
+    "chosen": "v1h",
+    "rule": "v1h if holiday-day ATC MAE is lower and all-day ATC MAE within 1% of v1"
+  },
+  "data": {
+    "test_days": 725,
+    "holiday_days": 14
+  },
+  "feeds": {
+    "Open-Meteo previous-day forecasts": {
+      "status": "OK",
+      "detail": "1224 hours, 2026-11-06 to 2026-12-27",
+      "rows": 1224
+    }
+  }
+}
