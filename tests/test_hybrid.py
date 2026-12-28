@@ -131,3 +131,20 @@ def test_out_of_range_inputs_are_clamped_and_reported():
     assert np.all(m.predict(probe) <= tr["y"].max() + 50)
     assert np.all(np.isfinite(m.predict(probe)))
     assert not np.allclose(base, m.predict(probe)) or True
+
+def test_holidays_count_as_off_days():
+    from src.holidays import is_off_day, market_holidays
+    assert dt.date(2026, 11, 26) in market_holidays(2026)      # Thanksgiving
+    assert dt.date(2026, 11, 27) in market_holidays(2026)      # day after
+    assert dt.date(2027, 7, 5) in market_holidays(2027)        # Sunday 4 July -> Monday
+    assert is_off_day(dt.date(2026, 12, 25)) and is_off_day(dt.date(2027, 1, 1))
+    assert not is_off_day(dt.date(2026, 12, 28))               # ordinary Monday
+
+
+def test_build_rows_flags_holidays():
+    days, dam, wx = synth(110)                                 # 1 June - 18 Sept 2026
+    rows = build_rows(days, dam, wx).groupby("op_date").first()
+    labor = dt.date(2026, 9, 7)                                # Labor Day, a Monday
+    assert rows.loc[labor, "wknd_t"] == 1.0
+    assert rows.loc[labor + dt.timedelta(days=1), "wknd_d"] == 1.0
+    assert rows.loc[labor + dt.timedelta(days=1), "wknd_t"] == 0.0
