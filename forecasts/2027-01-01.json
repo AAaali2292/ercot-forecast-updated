@@ -1,0 +1,1179 @@
+{
+  "schema": 2,
+  "target_date": "2027-01-01",
+  "market": "ERCOT day-ahead market, Hub Average (HB_HUBAVG) settlement point price",
+  "generated_at_ct": "2026-12-30T13:52:46-06:00",
+  "generated_at_utc": "2026-12-30T19:54:59+00:00",
+  "dam_close_ct": "2026-12-31T10:00:00-06:00",
+  "pre_close": true,
+  "live": true,
+  "code_version": "85d3727",
+  "run_url": "https://github.com/AAaali2292/ercot-forecast-updated/actions/runs/52827645369",
+  "primary_model": "hybrid",
+  "primary_is_fallback": false,
+  "training_weather_fallback": false,
+  "summary": {
+    "hybrid": {
+      "atc": 10.9,
+      "peak": 10.65,
+      "onpeak": 9.94,
+      "max": 18.98
+    },
+    "stack": {
+      "atc": 22.36,
+      "peak": 22.54,
+      "onpeak": 22.49,
+      "max": 23.0
+    },
+    "persistence": {
+      "atc": 13.3,
+      "peak": 13.51,
+      "onpeak": 12.77,
+      "max": 20.12
+    },
+    "seasonal": {
+      "atc": 9.37,
+      "peak": 2.71,
+      "onpeak": 4.94,
+      "max": 23.73
+    }
+  },
+  "hourly": [
+    {
+      "he": 1,
+      "hybrid": 13.85,
+      "stack": 21.93,
+      "persistence": 14.09,
+      "seasonal": 23.73,
+      "hybrid_p10": 5.43,
+      "hybrid_p90": 22.44
+    },
+    {
+      "he": 2,
+      "hybrid": 13.21,
+      "stack": 21.85,
+      "persistence": 14.07,
+      "seasonal": 21.86,
+      "hybrid_p10": 4.79,
+      "hybrid_p90": 21.8
+    },
+    {
+      "he": 3,
+      "hybrid": 12.98,
+      "stack": 22.02,
+      "persistence": 14.26,
+      "seasonal": 20.42,
+      "hybrid_p10": 4.56,
+      "hybrid_p90": 21.57
+    },
+    {
+      "he": 4,
+      "hybrid": 12.76,
+      "stack": 22.02,
+      "persistence": 15.49,
+      "seasonal": 20.18,
+      "hybrid_p10": 4.34,
+      "hybrid_p90": 21.35
+    },
+    {
+      "he": 5,
+      "hybrid": 14.64,
+      "stack": 22.26,
+      "persistence": 16.5,
+      "seasonal": 19.81,
+      "hybrid_p10": 6.22,
+      "hybrid_p90": 23.23
+    },
+    {
+      "he": 6,
+      "hybrid": 18.98,
+      "stack": 22.59,
+      "persistence": 18.55,
+      "seasonal": 21.04,
+      "hybrid_p10": 10.56,
+      "hybrid_p90": 27.57
+    },
+    {
+      "he": 7,
+      "hybrid": 14.16,
+      "stack": 22.84,
+      "persistence": 17.74,
+      "seasonal": 18.48,
+      "hybrid_p10": 6.61,
+      "hybrid_p90": 20.0
+    },
+    {
+      "he": 8,
+      "hybrid": 14.4,
+      "stack": 23.0,
+      "persistence": 18.61,
+      "seasonal": 19.29,
+      "hybrid_p10": 6.85,
+      "hybrid_p90": 20.24
+    },
+    {
+      "he": 9,
+      "hybrid": 8.11,
+      "stack": 22.84,
+      "persistence": 14.95,
+      "seasonal": 12.4,
+      "hybrid_p10": 0.56,
+      "hybrid_p90": 13.95
+    },
+    {
+      "he": 10,
+      "hybrid": 4.11,
+      "stack": 22.51,
+      "persistence": 10.68,
+      "seasonal": 4.31,
+      "hybrid_p10": -3.44,
+      "hybrid_p90": 9.95
+    },
+    {
+      "he": 11,
+      "hybrid": 5.89,
+      "stack": 22.35,
+      "persistence": 10.25,
+      "seasonal": -1.18,
+      "hybrid_p10": -1.66,
+      "hybrid_p90": 11.73
+    },
+    {
+      "he": 12,
+      "hybrid": 8.31,
+      "stack": 22.18,
+      "persistence": 8.7,
+      "seasonal": -1.77,
+      "hybrid_p10": 0.76,
+      "hybrid_p90": 14.15
+    },
+    {
+      "he": 13,
+      "hybrid": 10.4,
+      "stack": 22.18,
+      "persistence": 7.17,
+      "seasonal": -3.96,
+      "hybrid_p10": 2.85,
+      "hybrid_p90": 16.24
+    },
+    {
+      "he": 14,
+      "hybrid": 9.44,
+      "stack": 22.1,
+      "persistence": 7.45,
+      "seasonal": -4.58,
+      "hybrid_p10": 1.89,
+      "hybrid_p90": 15.28
+    },
+    {
+      "he": 15,
+      "hybrid": 12.42,
+      "stack": 22.26,
+      "persistence": 7.4,
+      "seasonal": -5.91,
+      "hybrid_p10": -0.16,
+      "hybrid_p90": 18.28
+    },
+    {
+      "he": 16,
+      "hybrid": 10.2,
+      "stack": 22.47,
+      "persistence": 6.55,
+      "seasonal": -5.8,
+      "hybrid_p10": -2.38,
+      "hybrid_p90": 16.06
+    },
+    {
+      "he": 17,
+      "hybrid": 11.42,
+      "stack": 22.67,
+      "persistence": 12.23,
+      "seasonal": -0.95,
+      "hybrid_p10": -1.16,
+      "hybrid_p90": 17.28
+    },
+    {
+      "he": 18,
+      "hybrid": 14.75,
+      "stack": 22.92,
+      "persistence": 20.12,
+      "seasonal": 8.6,
+      "hybrid_p10": 2.17,
+      "hybrid_p90": 20.61
+    },
+    {
+      "he": 19,
+      "hybrid": 9.23,
+      "stack": 22.59,
+      "persistence": 18.99,
+      "seasonal": 10.47,
+      "hybrid_p10": -3.35,
+      "hybrid_p90": 15.09
+    },
+    {
+      "he": 20,
+      "hybrid": 5.87,
+      "stack": 22.35,
+      "persistence": 15.76,
+      "seasonal": 9.83,
+      "hybrid_p10": -6.71,
+      "hybrid_p90": 11.73
+    },
+    {
+      "he": 21,
+      "hybrid": 11.05,
+      "stack": 22.35,
+      "persistence": 14.38,
+      "seasonal": 9.99,
+      "hybrid_p10": -6.53,
+      "hybrid_p90": 15.97
+    },
+    {
+      "he": 22,
+      "hybrid": 9.24,
+      "stack": 22.18,
+      "persistence": 13.39,
+      "seasonal": 9.79,
+      "hybrid_p10": -8.34,
+      "hybrid_p90": 14.16
+    },
+    {
+      "he": 23,
+      "hybrid": 7.9,
+      "stack": 22.1,
+      "persistence": 11.76,
+      "seasonal": 9.89,
+      "hybrid_p10": -9.68,
+      "hybrid_p90": 12.82
+    },
+    {
+      "he": 24,
+      "hybrid": 8.22,
+      "stack": 22.1,
+      "persistence": 10.13,
+      "seasonal": 9.01,
+      "hybrid_p10": -9.36,
+      "hybrid_p90": 13.14
+    }
+  ],
+  "intervals": {
+    "atc_p10": 4.29,
+    "atc_p90": 13.57,
+    "peak_p10": 0.6,
+    "peak_p90": 15.81
+  },
+  "hybrid": {
+    "atc_p10": 4.29,
+    "atc_p90": 13.57,
+    "peak_p10": 0.6,
+    "peak_p90": 15.81,
+    "train_days": 120,
+    "training_weather": "Open-Meteo previous-day forecasts (no look-ahead)",
+    "training_weather_fallback": false,
+    "change_basis": "tomorrow and today: live NWP (archive unavailable)",
+    "hours_filled_from_persistence": [],
+    "rolling_cv": {
+      "days": 28,
+      "hourly_mae": 5.99,
+      "daily_avg_mae": 3.41
+    },
+    "coefficients": {
+      "night": {
+        "n_rows": 720,
+        "robust_scale": 6.17,
+        "intercept": 27.7028,
+        "coef": {
+          "lag1": -0.2802,
+          "lag1_mean": 0.8283,
+          "lag7": -0.0048,
+          "dd": 0.2567,
+          "d_dd": 0.189,
+          "wind_cf": -15.1019,
+          "solar_cf": 0.0,
+          "d_wind_cf": -6.9254,
+          "d_solar_cf": 0.0,
+          "wknd_t": 1.1378,
+          "wknd_d": -1.1501,
+          "he2": -0.7654,
+          "he3": -1.7672,
+          "he4": -1.8468,
+          "he5": -0.7173,
+          "he6": 3.14
+        }
+      },
+      "morning": {
+        "n_rows": 960,
+        "robust_scale": 5.23,
+        "intercept": 19.9809,
+        "coef": {
+          "lag1": 0.1686,
+          "lag1_mean": 0.3722,
+          "lag7": 0.1448,
+          "dd": 0.1514,
+          "d_dd": 0.2391,
+          "wind_cf": -6.0891,
+          "solar_cf": -28.3792,
+          "d_wind_cf": -9.8072,
+          "d_solar_cf": -15.5762,
+          "wknd_t": -2.8593,
+          "wknd_d": 2.7727,
+          "he8": 0.4182,
+          "he9": -2.0568,
+          "he10": -0.105,
+          "he11": 3.3082,
+          "he12": 5.7246,
+          "he13": 6.8815,
+          "he14": 6.0897
+        }
+      },
+      "peak": {
+        "n_rows": 717,
+        "robust_scale": 8.247,
+        "intercept": 29.6045,
+        "coef": {
+          "lag1": 0.5616,
+          "lag1_mean": 0.0997,
+          "lag7": 0.173,
+          "dd": 0.1751,
+          "d_dd": 0.2789,
+          "wind_cf": -11.5085,
+          "solar_cf": -2.8967,
+          "d_wind_cf": -17.942,
+          "d_solar_cf": -51.6721,
+          "wknd_t": -3.5767,
+          "wknd_d": 3.3665,
+          "he16": -0.1069,
+          "he17": 1.9184,
+          "he18": 3.4199,
+          "he19": 3.2811,
+          "he20": 3.1937
+        }
+      },
+      "evening": {
+        "n_rows": 476,
+        "robust_scale": 11.918,
+        "intercept": 33.2913,
+        "coef": {
+          "lag1": 0.4263,
+          "lag1_mean": 0.0798,
+          "lag7": 0.0817,
+          "dd": -0.112,
+          "d_dd": 0.2574,
+          "wind_cf": -24.919,
+          "solar_cf": 0.0,
+          "d_wind_cf": -13.6145,
+          "d_solar_cf": 0.0,
+          "wknd_t": -5.1356,
+          "wknd_d": 2.8906,
+          "he22": -0.9825,
+          "he23": -1.5739,
+          "he24": -2.9241
+        }
+      }
+    },
+    "clamped_inputs": [
+      {
+        "block": "morning",
+        "feature": "lag7",
+        "hours": 2,
+        "train_min": -3.36,
+        "train_max": 81.3,
+        "live_values": [
+          -3.96,
+          -4.58
+        ]
+      },
+      {
+        "block": "peak",
+        "feature": "lag7",
+        "hours": 2,
+        "train_min": -2.38,
+        "train_max": 159.67,
+        "live_values": [
+          -5.91,
+          -5.8
+        ]
+      },
+      {
+        "block": "evening",
+        "feature": "lag7",
+        "hours": 4,
+        "train_min": 11.63,
+        "train_max": 161.48,
+        "live_values": [
+          9.99,
+          9.79,
+          9.89,
+          9.01
+        ]
+      }
+    ],
+    "features_live": [
+      {
+        "op_date": "2027-01-01",
+        "he": 1,
+        "block": "night",
+        "lag1": 14.09,
+        "lag1_mean": 13.3008,
+        "lag7": 23.73,
+        "dd": 11.114,
+        "d_dd": -6.616,
+        "wind_cf": 0.5666,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.2122,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 13.8525
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 2,
+        "block": "night",
+        "lag1": 14.07,
+        "lag1_mean": 13.3008,
+        "lag7": 21.86,
+        "dd": 11.148,
+        "d_dd": -7.251,
+        "wind_cf": 0.5575,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.2003,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 13.2095
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 3,
+        "block": "night",
+        "lag1": 14.26,
+        "lag1_mean": 13.3008,
+        "lag7": 20.42,
+        "dd": 10.581,
+        "d_dd": -8.028,
+        "wind_cf": 0.4799,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.2096,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 12.9767
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 4,
+        "block": "night",
+        "lag1": 15.49,
+        "lag1_mean": 13.3008,
+        "lag7": 20.18,
+        "dd": 8.604,
+        "d_dd": -9.558,
+        "wind_cf": 0.4433,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.1441,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 12.7633
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 5,
+        "block": "night",
+        "lag1": 16.5,
+        "lag1_mean": 13.3008,
+        "lag7": 19.81,
+        "dd": 6.886,
+        "d_dd": -11.24,
+        "wind_cf": 0.3672,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.0523,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 14.6371
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 6,
+        "block": "night",
+        "lag1": 18.55,
+        "lag1_mean": 13.3008,
+        "lag7": 21.04,
+        "dd": 5.575,
+        "d_dd": -12.747,
+        "wind_cf": 0.3008,
+        "solar_cf": 0.0,
+        "d_wind_cf": -0.0472,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 18.9842
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 7,
+        "block": "morning",
+        "lag1": 17.74,
+        "lag1_mean": 13.3008,
+        "lag7": 18.48,
+        "dd": 3.859,
+        "d_dd": -14.108,
+        "wind_cf": 0.2492,
+        "solar_cf": 0.0,
+        "d_wind_cf": -0.066,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 14.1624
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 8,
+        "block": "morning",
+        "lag1": 18.61,
+        "lag1_mean": 13.3008,
+        "lag7": 19.29,
+        "dd": 3.46,
+        "d_dd": -13.74,
+        "wind_cf": 0.2354,
+        "solar_cf": 0.003,
+        "d_wind_cf": -0.0194,
+        "d_solar_cf": 0.0005,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 14.4045
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 9,
+        "block": "morning",
+        "lag1": 14.95,
+        "lag1_mean": 13.3008,
+        "lag7": 12.4,
+        "dd": 2.153,
+        "d_dd": -11.613,
+        "wind_cf": 0.2184,
+        "solar_cf": 0.0801,
+        "d_wind_cf": 0.0213,
+        "d_solar_cf": 0.0028,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 8.1062
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 10,
+        "block": "morning",
+        "lag1": 10.68,
+        "lag1_mean": 13.3008,
+        "lag7": 4.31,
+        "dd": 0.347,
+        "d_dd": -9.624,
+        "wind_cf": 0.1789,
+        "solar_cf": 0.2203,
+        "d_wind_cf": 0.044,
+        "d_solar_cf": 0.022,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 4.1118
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 11,
+        "block": "morning",
+        "lag1": 10.25,
+        "lag1_mean": 13.3008,
+        "lag7": -1.18,
+        "dd": 1.594,
+        "d_dd": -5.044,
+        "wind_cf": 0.2159,
+        "solar_cf": 0.3216,
+        "d_wind_cf": 0.0521,
+        "d_solar_cf": -0.0506,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 5.892
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 12,
+        "block": "morning",
+        "lag1": 8.7,
+        "lag1_mean": 13.3008,
+        "lag7": -1.77,
+        "dd": 3.528,
+        "d_dd": -0.327,
+        "wind_cf": 0.2204,
+        "solar_cf": 0.4211,
+        "d_wind_cf": -0.0562,
+        "d_solar_cf": -0.0968,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 8.3117
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 13,
+        "block": "morning",
+        "lag1": 7.17,
+        "lag1_mean": 13.3008,
+        "lag7": -3.96,
+        "dd": 4.847,
+        "d_dd": 3.031,
+        "wind_cf": 0.2325,
+        "solar_cf": 0.4435,
+        "d_wind_cf": -0.0625,
+        "d_solar_cf": -0.1651,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 10.4017
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 14,
+        "block": "morning",
+        "lag1": 7.45,
+        "lag1_mean": 13.3008,
+        "lag7": -4.58,
+        "dd": 5.385,
+        "d_dd": 5.367,
+        "wind_cf": 0.3075,
+        "solar_cf": 0.4334,
+        "d_wind_cf": 0.0052,
+        "d_solar_cf": -0.164,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 9.4444
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 15,
+        "block": "peak",
+        "lag1": 7.4,
+        "lag1_mean": 13.3008,
+        "lag7": -5.91,
+        "dd": 5.859,
+        "d_dd": 5.196,
+        "wind_cf": 0.2648,
+        "solar_cf": 0.3964,
+        "d_wind_cf": -0.0844,
+        "d_solar_cf": -0.1327,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 12.4228
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 16,
+        "block": "peak",
+        "lag1": 6.55,
+        "lag1_mean": 13.3008,
+        "lag7": -5.8,
+        "dd": 5.654,
+        "d_dd": 5.216,
+        "wind_cf": 0.2602,
+        "solar_cf": 0.3163,
+        "d_wind_cf": -0.1062,
+        "d_solar_cf": -0.0884,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 10.1968
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 17,
+        "block": "peak",
+        "lag1": 12.23,
+        "lag1_mean": 13.3008,
+        "lag7": -0.95,
+        "dd": 4.793,
+        "d_dd": 3.584,
+        "wind_cf": 0.3042,
+        "solar_cf": 0.1801,
+        "d_wind_cf": -0.0258,
+        "d_solar_cf": -0.0482,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 11.4232
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 18,
+        "block": "peak",
+        "lag1": 20.12,
+        "lag1_mean": 13.3008,
+        "lag7": 8.6,
+        "dd": 3.186,
+        "d_dd": -1.239,
+        "wind_cf": 0.3774,
+        "solar_cf": 0.0299,
+        "d_wind_cf": -0.0277,
+        "d_solar_cf": -0.0046,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 14.7541
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 19,
+        "block": "peak",
+        "lag1": 18.99,
+        "lag1_mean": 13.3008,
+        "lag7": 10.47,
+        "dd": 2.123,
+        "d_dd": -4.471,
+        "wind_cf": 0.505,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.1044,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 9.2273
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 20,
+        "block": "peak",
+        "lag1": 15.76,
+        "lag1_mean": 13.3008,
+        "lag7": 9.83,
+        "dd": 1.535,
+        "d_dd": -6.547,
+        "wind_cf": 0.5628,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.104,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 5.8748
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 21,
+        "block": "evening",
+        "lag1": 14.38,
+        "lag1_mean": 13.3008,
+        "lag7": 9.99,
+        "dd": 0.902,
+        "d_dd": -8.24,
+        "wind_cf": 0.5742,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.0122,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 11.0462
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 22,
+        "block": "evening",
+        "lag1": 13.39,
+        "lag1_mean": 13.3008,
+        "lag7": 9.79,
+        "dd": 0.504,
+        "d_dd": -9.293,
+        "wind_cf": 0.587,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.0016,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 9.2402
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 23,
+        "block": "evening",
+        "lag1": 11.76,
+        "lag1_mean": 13.3008,
+        "lag7": 9.89,
+        "dd": 0.674,
+        "d_dd": -9.773,
+        "wind_cf": 0.5813,
+        "solar_cf": 0.0,
+        "d_wind_cf": 0.006,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 7.8954
+      },
+      {
+        "op_date": "2027-01-01",
+        "he": 24,
+        "block": "evening",
+        "lag1": 10.13,
+        "lag1_mean": 13.3008,
+        "lag7": 9.01,
+        "dd": 0.142,
+        "d_dd": -10.645,
+        "wind_cf": 0.5097,
+        "solar_cf": 0.0,
+        "d_wind_cf": -0.0492,
+        "d_solar_cf": 0.0,
+        "wknd_t": 1.0,
+        "wknd_d": 0.0,
+        "pred": 8.2194
+      }
+    ]
+  },
+  "stack": {
+    "drivers": [
+      {
+        "he": 1,
+        "price": 21.9,
+        "load": 47400.6,
+        "wind": 30502.2,
+        "solar": 0.0,
+        "net_load": 16898.4,
+        "temp_f": 53.9
+      },
+      {
+        "he": 2,
+        "price": 21.9,
+        "load": 46023.0,
+        "wind": 30869.1,
+        "solar": 0.0,
+        "net_load": 15153.9,
+        "temp_f": 53.9
+      },
+      {
+        "he": 3,
+        "price": 22.0,
+        "load": 44884.0,
+        "wind": 27128.4,
+        "solar": 0.0,
+        "net_load": 17755.6,
+        "temp_f": 54.4
+      },
+      {
+        "he": 4,
+        "price": 22.0,
+        "load": 44266.9,
+        "wind": 26834.3,
+        "solar": 0.0,
+        "net_load": 17432.6,
+        "temp_f": 56.4
+      },
+      {
+        "he": 5,
+        "price": 22.3,
+        "load": 44680.4,
+        "wind": 20871.1,
+        "solar": 0.0,
+        "net_load": 23809.3,
+        "temp_f": 58.1
+      },
+      {
+        "he": 6,
+        "price": 22.6,
+        "load": 45843.2,
+        "wind": 16226.8,
+        "solar": 0.0,
+        "net_load": 29616.5,
+        "temp_f": 59.4
+      },
+      {
+        "he": 7,
+        "price": 22.8,
+        "load": 47399.9,
+        "wind": 14171.5,
+        "solar": 0.0,
+        "net_load": 33228.5,
+        "temp_f": 61.1
+      },
+      {
+        "he": 8,
+        "price": 23.0,
+        "load": 49194.4,
+        "wind": 13276.1,
+        "solar": 202.7,
+        "net_load": 35715.6,
+        "temp_f": 61.5
+      },
+      {
+        "he": 9,
+        "price": 22.8,
+        "load": 50625.1,
+        "wind": 13042.5,
+        "solar": 4366.1,
+        "net_load": 33216.5,
+        "temp_f": 62.8
+      },
+      {
+        "he": 10,
+        "price": 22.5,
+        "load": 51530.7,
+        "wind": 11078.7,
+        "solar": 11196.7,
+        "net_load": 29255.2,
+        "temp_f": 64.7
+      },
+      {
+        "he": 11,
+        "price": 22.3,
+        "load": 52091.4,
+        "wind": 11557.4,
+        "solar": 14789.8,
+        "net_load": 25744.2,
+        "temp_f": 66.6
+      },
+      {
+        "he": 12,
+        "price": 22.2,
+        "load": 52422.1,
+        "wind": 11251.5,
+        "solar": 18130.6,
+        "net_load": 23040.0,
+        "temp_f": 68.5
+      },
+      {
+        "he": 13,
+        "price": 22.2,
+        "load": 52649.9,
+        "wind": 11183.6,
+        "solar": 18585.6,
+        "net_load": 22880.8,
+        "temp_f": 69.8
+      },
+      {
+        "he": 14,
+        "price": 22.1,
+        "load": 52894.2,
+        "wind": 14376.9,
+        "solar": 18305.6,
+        "net_load": 20211.6,
+        "temp_f": 70.4
+      },
+      {
+        "he": 15,
+        "price": 22.3,
+        "load": 53316.3,
+        "wind": 12492.6,
+        "solar": 16836.6,
+        "net_load": 23987.1,
+        "temp_f": 70.9
+      },
+      {
+        "he": 16,
+        "price": 22.5,
+        "load": 53706.7,
+        "wind": 12325.0,
+        "solar": 13411.1,
+        "net_load": 27970.6,
+        "temp_f": 70.7
+      },
+      {
+        "he": 17,
+        "price": 22.7,
+        "load": 54046.7,
+        "wind": 14484.8,
+        "solar": 7574.1,
+        "net_load": 31987.7,
+        "temp_f": 69.8
+      },
+      {
+        "he": 18,
+        "price": 22.9,
+        "load": 54289.6,
+        "wind": 17932.9,
+        "solar": 1313.6,
+        "net_load": 35043.1,
+        "temp_f": 68.2
+      },
+      {
+        "he": 19,
+        "price": 22.6,
+        "load": 54543.9,
+        "wind": 24247.3,
+        "solar": 0.0,
+        "net_load": 30296.6,
+        "temp_f": 67.1
+      },
+      {
+        "he": 20,
+        "price": 22.3,
+        "load": 54452.0,
+        "wind": 27506.9,
+        "solar": 0.0,
+        "net_load": 26945.1,
+        "temp_f": 66.5
+      },
+      {
+        "he": 21,
+        "price": 22.3,
+        "load": 53564.5,
+        "wind": 28319.1,
+        "solar": 0.0,
+        "net_load": 25245.4,
+        "temp_f": 65.9
+      },
+      {
+        "he": 22,
+        "price": 22.2,
+        "load": 52059.9,
+        "wind": 29412.5,
+        "solar": 0.0,
+        "net_load": 22647.4,
+        "temp_f": 65.5
+      },
+      {
+        "he": 23,
+        "price": 22.1,
+        "load": 50348.6,
+        "wind": 29175.3,
+        "solar": 0.0,
+        "net_load": 21173.3,
+        "temp_f": 65.7
+      },
+      {
+        "he": 24,
+        "price": 22.1,
+        "load": 47039.9,
+        "wind": 26713.3,
+        "solar": 0.0,
+        "net_load": 20326.6,
+        "temp_f": 64.9
+      }
+    ],
+    "summary": {
+      "peak_p10": 22.3,
+      "peak_p90": 22.98,
+      "p_scarcity": 0.0,
+      "peak_load_mw": 54544.0,
+      "peak_net_load_mw": 35716.0,
+      "wind_peak_block_mw": 18165.0,
+      "solar_peak_block_mw": 6523.0,
+      "gas_burn_bcfd": 3.67,
+      "implied_heat_rate": 8.78,
+      "spark_spread_7": 2.07,
+      "marginal_unit_peak": "CCGT",
+      "max_temp_f": 70.9
+    },
+    "inputs": {
+      "gas_price": 2.62,
+      "gas_source": "EIA Henry Hub spot",
+      "gas_as_of": "2026-12-29",
+      "installed_mw": {
+        "storage": 21136.0,
+        "solar": 40812.0,
+        "wind": 40820.0,
+        "hydro": 579.0,
+        "other": 0.0,
+        "gas": 69555.0,
+        "coal": 13705.0,
+        "nuclear": 5268.0
+      },
+      "load_model_source": "EIA-930",
+      "load_model_hours": 2229,
+      "load_model_mape_pct": 2.293,
+      "wind_bias_k": 1.251,
+      "solar_bias_k": 1.077,
+      "n_sims": 400
+    }
+  },
+  "model_errors": {},
+  "dam_known_through": "2026-12-31",
+  "assumptions": {
+    "henry_hub": 3.2,
+    "hsc_basis": -0.05,
+    "coal_prb": 2.1,
+    "nuclear_fuel": 0.75,
+    "vom_ccgt": 2.5,
+    "vom_ct": 5.0,
+    "vom_steam": 4.0,
+    "vom_coal": 4.5,
+    "vom_nuclear": 2.2,
+    "vom_ice": 6.0,
+    "wind_offer": -22.0,
+    "solar_offer": -5.0,
+    "voll": 5000.0,
+    "price_floor": -251.0,
+    "ordc_min_contingency": 3000.0,
+    "ordc_sigma": 1100.0,
+    "forced_outage_rate": 0.05,
+    "planned_outage_rate": 0.06,
+    "ambient_derate_gas": 0.06,
+    "include_storage": true,
+    "storage_offer": 75.0,
+    "storage_peak_availability": 0.7,
+    "n_sims": 400,
+    "load_sigma_frac": 0.035,
+    "wind_sigma_frac": 0.22,
+    "solar_sigma_frac": 0.1,
+    "outage_sigma": 0.035,
+    "hybrid_train_days": 120,
+    "hybrid_min_train_days": 21,
+    "hybrid_halflife_days": 30.0,
+    "hybrid_ridge": 1.0,
+    "hybrid_huber_k": 1.345,
+    "hybrid_cv_days": 28,
+    "scarcity_threshold": 200.0,
+    "min_coverage_pct": 80.0
+  },
+  "feeds": {
+    "ERCOT MIS DAM prices": {
+      "status": "OK",
+      "detail": "fetched 4 file(s), +0 rows",
+      "rows": 0
+    },
+    "ERCOT prices (dashboard)": {
+      "status": "OK",
+      "detail": "RT 55 intervals [2026-12-30]; DAM 24 hours [2026-12-30]",
+      "rows": 55
+    },
+    "DAM cross-check dashboard vs MIS": {
+      "status": "OK",
+      "detail": "168 hub-hours compared, max |diff| $0.0000",
+      "rows": null
+    },
+    "Open-Meteo NWP (live)": {
+      "status": "OK",
+      "detail": "2304 hours, 09-28 to 01-02",
+      "rows": 2304
+    },
+    "Open-Meteo previous-day forecasts": {
+      "status": "OK",
+      "detail": "3816 hours, 2026-07-25 to 2026-12-31",
+      "rows": 3816
+    },
+    "Hybrid inputs outside training range": {
+      "status": "WARN",
+      "detail": "morning:lag7 x2; peak:lag7 x2; evening:lag7 x4",
+      "rows": null
+    },
+    "Hybrid model": {
+      "status": "OK",
+      "detail": "trained on 120 days through 2026-12-31; training weather: Open-Meteo previous-day forecasts (no look-ahead); rolling CV {'days': 28, 'hourly_mae': 5.99, 'daily_avg_mae': 3.41}",
+      "rows": null
+    },
+    "ERCOT fuel mix": {
+      "status": "OK",
+      "detail": "455 intervals 12-29 00:00-12-30 13:50; installed gas 69,555 / wind 40,820 / solar 40,812 / storage 21,136 MW",
+      "rows": 455
+    },
+    "EIA-930 ERCOT demand": {
+      "status": "OK",
+      "detail": "2900 hours, 2026-08-31 to 2026-12-30",
+      "rows": 2900
+    },
+    "Gas price": {
+      "status": "OK",
+      "detail": "EIA Henry Hub spot $2.620/MMBtu (2026-12-29)",
+      "rows": null
+    },
+    "Load model": {
+      "status": "OK",
+      "detail": "fit on 2229 hours from EIA-930; in-sample MAPE 2.29%",
+      "rows": 2229
+    },
+    "Renewable model": {
+      "status": "OK",
+      "detail": "wind k=1.25, solar k=1.08; installed 40,820 MW wind / 40,812 MW solar",
+      "rows": null
+    }
+  },
+  "saved_at_ct": "2026-12-30T13:54:59-06:00"
+}
