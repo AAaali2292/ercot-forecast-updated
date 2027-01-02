@@ -1,11 +1,11 @@
 {
   "target_date": "2027-01-02",
-  "captured_at_ct": "2027-01-02T06:40:52-06:00",
-  "intervals": 26,
+  "captured_at_ct": "2027-01-02T08:03:15-06:00",
+  "intervals": 31,
   "expected_intervals": 96,
-  "coverage_pct": 27.1,
+  "coverage_pct": 32.3,
   "rt": {
-    "atc": 9.21,
+    "atc": 9.34,
     "peak": null,
     "max": 11.32,
     "min": 7.12,
@@ -19,14 +19,15 @@
     "4": 10.27,
     "5": 9.03,
     "6": 10.33,
-    "7": 10.1
+    "7": 10.47,
+    "8": 9.43
   },
   "fundamentals": {
-    "intervals": 79,
-    "coverage_pct": 27.4,
+    "intervals": 96,
+    "coverage_pct": 33.3,
     "peak_load_mw": 46968.0,
     "peak_net_load_mw": 19239.0,
-    "min_net_load_mw": 17810.0,
+    "min_net_load_mw": 17566.0,
     "wind_peak_block_mw": null,
     "solar_peak_block_mw": null
   }
